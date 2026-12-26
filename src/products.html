@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge,chrome=1" />
-    <title>Products - Junjie</title>
+    <title>RamHint for Mac and other tools by Junjie</title>
     <link rel="shortcut icon" type="image/png" href="assets/avatar.jpg" />
     <link rel="canonical" href="https://junjie.xyz/products.html" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Products by Junjie: Auto Window Arranger and Obsidian Links."
+      content="Download RamHint for Mac, compare Free and Pro, and find support and license terms. Also explore Auto Window Arranger and Obsidian Links."
     />
     <meta name="author" content="Junjie" />
     <meta name="theme-color" content="#ece8df" />
@@ -146,6 +146,32 @@
         gap: 14px;
       }
 
+      #ramhint .product-copy {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+
+      #ramhint h2 a:hover,
+      #ramhint h2 a:focus-visible {
+        text-decoration: underline;
+        text-underline-offset: 5px;
+      }
+
+      .offer {
+        padding-left: 1rem;
+        border-left: 3px solid var(--accent);
+        line-height: 1.65;
+      }
+
+      .offer p {
+        margin: 0;
+      }
+
+      .offer p + p {
+        margin-top: 0.55rem;
+        color: var(--muted);
+      }
+
       h2 {
         font-size: clamp(2rem, 5vw, 3.2rem);
         line-height: 1;
@@ -229,11 +255,42 @@
         <p class="eyebrow">Products</p>
         <h1>Tools I’ve built</h1>
         <p class="summary">
-          A small collection of products and utilities built by Junjie.
+          RamHint is a free Mac utility. RamHint Pro is the only license planned for this store. Auto Window Arranger and Obsidian Links are separate products.
         </p>
       </header>
 
       <main class="product-list" aria-label="Products by Junjie">
+        <article class="product" id="ramhint">
+          <img
+            class="product-image"
+            src="assets/ramhint/icon.webp"
+            alt="RamHint app icon"
+            width="256"
+            height="256"
+          />
+          <div class="product-copy">
+            <p class="eyebrow">Native macOS app</p>
+            <h2><a href="apps/ramhint/">RamHint</a></h2>
+            <p class="product-description">
+              See memory use by app in the menu bar. Check a ten-minute chart and get a quiet alert when an app stays above the limit you set. Requires macOS 14 or later.
+            </p>
+            <div class="offer">
+              <p><strong>RamHint Pro for Mac</strong> is not yet for sale. It adds a separate alert limit for each app and a warning when memory use rises quickly.</p>
+              <p>We plan to charge US$14.99 once for up to 3 Macs, including all 1.x updates. No subscription. Buyers can request a full refund within 14 days of purchase.</p>
+              <p>When sales open, Creem will email one license key with your receipt. Enter it in RamHint under Settings → Pro.</p>
+            </div>
+            <nav class="product-links" aria-label="RamHint links">
+              <a href="apps/ramhint/#download">Download the free app</a>
+              <a href="apps/ramhint/#pricing">Free and Pro</a>
+              <a href="apps/ramhint/terms.html">Terms of Service</a>
+              <a href="apps/ramhint/privacy.html">Privacy Policy</a>
+              <a href="apps/ramhint/refund.html">Refund Policy</a>
+              <a href="apps/ramhint/support.html#license">License support</a>
+              <a href="apps/ramhint/zh/" lang="zh-Hans">应用内存占用提醒（中文）</a>
+            </nav>
+          </div>
+        </article>
+
         <article class="product">
           <img
             class="product-image"
@@ -279,7 +336,12 @@
         </article>
       </main>
 
-      <p class="footer-note"><a href="https://junjie.xyz/">← Junjie home</a></p>
+      <p class="footer-note">
+        <a href="https://junjie.xyz/">← Junjie home</a>
+        · <a href="apps/ramhint/terms.html">RamHint Terms of Service</a>
+        · <a href="apps/ramhint/privacy.html">Privacy Policy</a>
+        · <a href="mailto:ioriens@outlook.com">ioriens@outlook.com</a>
+      </p>
     </div>
   </body>
 </html>

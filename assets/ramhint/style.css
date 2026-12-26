@@ -1,0 +1,126 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fafaf7;
+  --ink: #142338;
+  --soft: #465669;
+  --blue: #184ab6;
+  --line: #cad2d8;
+  --panel: #eff2f3;
+  --gold: #ad470b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #10151c;
+    --ink: #f4f6fa;
+    --soft: #bdc8d4;
+    --blue: #9dc2ff;
+    --line: #3a4754;
+    --panel: #1c2530;
+    --gold: #ffb67a;
+  }
+}
+* {box-sizing:border-box}
+html {scroll-padding-top:2rem}
+body {margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.62 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+main,header,footer {width:min(1120px,90%);margin:auto}
+a {color:var(--blue);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover {text-decoration-thickness:2px}
+:focus-visible {outline:3px solid var(--gold);outline-offset:5px;border-radius:5px}
+header,nav,.brand,footer,.actions {display:flex;align-items:center;flex-wrap:wrap;gap:1.25rem}
+header,footer {justify-content:space-between;padding:1.25rem 0}
+header {border-bottom:1px solid var(--line)}
+footer {border-top:1px solid var(--line);font-size:.88rem;padding-block:2rem 3rem}
+.brand {gap:.65rem;color:inherit;font-size:1.14rem;font-weight:680;text-decoration:none;line-height:1.28}
+.brand small {display:block;font-size:.76rem;font-weight:450;color:var(--soft)}
+.brand img {border-radius:20%}
+nav {font-size:.94rem;font-weight:510}
+nav a {text-decoration:none;color:inherit}
+nav a:hover {color:var(--blue);text-decoration:underline}
+header details {position:relative}
+header summary {cursor:pointer;color:var(--blue)}
+header details div {position:absolute;z-index:5;right:0;top:2rem;width:max-content;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:.4rem;box-shadow:0 12px 26px #071d3c1a}
+header details a {display:block;padding:.36rem 1rem}
+header details [aria-current] {font-weight:720;text-decoration:underline}
+h1,h2,h3,p,figure {margin:0}
+h1,h2,h3 {line-height:1.14;letter-spacing:-.036em;text-wrap:balance}
+h1 {font-size:clamp(2.65rem,5.45vw,4.65rem);font-weight:720}
+h2 {font-size:clamp(1.85rem,3.15vw,2.7rem);font-weight:670}
+h3 {font-size:1.22rem;letter-spacing:-.015em;margin-bottom:.6rem}
+:lang(zh) h1,:lang(ja) h1 {line-height:1.23;letter-spacing:-.04em}
+p,figcaption {color:var(--soft);text-wrap:pretty}
+.hero,.walk {display:grid;grid-template-columns:1.12fr 1fr;gap:6%;align-items:center;padding:clamp(2.5rem,5vw,4.8rem) 0}
+.hero p {font-size:1.23rem;max-width:43ch;margin:1.5rem 0 2rem}
+.hero .requirements {margin:1rem 0 0;font-size:.88rem;max-width:52ch}
+.hero strong,.mark {display:inline-block;font-size:.83rem;font-weight:650;letter-spacing:.035em;color:var(--gold);margin-bottom:1.1rem}
+.actions {gap:1.2rem;font-size:1rem}
+.action {display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;border-radius:10px;padding:.85rem 1.25rem;font-weight:640}
+.action:hover {box-shadow:0 0 0 3px var(--blue)}
+.state {background:var(--panel);padding:.65rem 1rem;border-left:3px solid var(--gold);font-size:.94rem}
+figure {display:grid;justify-items:center}
+figure img {display:block;width:min(100%,396px);height:auto;filter:drop-shadow(0 3px 5px #07173315) drop-shadow(0 18px 22px #101f3221)}
+figcaption {font-size:.875rem;max-width:42ch;text-align:center;margin-top:1.25rem}
+section+section,.article section {border-top:1px solid var(--line);padding:3.8rem 0}
+.walk {grid-template-columns:1fr 1.12fr}
+.walk figure {order:-1}
+ol {counter-reset:guide;list-style:none;margin:1.9rem 0 0;padding:0}
+li {position:relative;padding-left:2.6rem;counter-increment:guide}
+li+li {margin-top:1.6rem}
+li:before {content:counter(guide,decimal-leading-zero);position:absolute;left:0;color:var(--gold);font-weight:580;font-variant-numeric:tabular-nums}
+li p,.plans p {font-size:1rem}
+.install {display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.install p,.plans p {margin:1rem 0}
+.plans {padding-left:2.5rem;border-left:1px solid var(--line)}
+.plan {font-size:1.32rem;letter-spacing:-.02em}
+.plan-title {display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem 1rem;border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1.5rem}
+.plan-title b {font-size:.9rem;font-weight:570;color:var(--gold)}
+.install .release {font-size:.95rem}
+.install details summary {cursor:pointer;font-size:.95rem;color:var(--blue);padding:.4rem 0}
+.install>div {min-width:0}
+.policies {display:flex;flex-wrap:wrap;gap:.55rem 1.1rem;margin-top:1rem;font-size:.94rem}
+.policies a {padding-block:.3rem}
+.faq,.article {max-width:800px}
+.faq {margin:auto}
+.faq h2 {margin-bottom:1.5rem}
+.faq details {border-top:1px solid var(--line);padding:1.2rem .1rem}
+.faq summary {font-weight:590;cursor:pointer}
+.faq p {margin:.8rem 0 0}
+.article {padding:4rem 0}
+.article h1 {font-size:clamp(2.2rem,4vw,3.5rem)}
+.article .lead {font-size:1.22rem;margin:1rem 0 2.5rem}
+.article section {padding:1.8rem 0}
+.article h2 {font-size:1.4rem;letter-spacing:-.015em;margin-bottom:.8rem}
+code {display:block;font-size:.8rem;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:800px) {
+  .hero,.walk,.install {grid-template-columns:1fr;gap:2.6rem}
+  .hero p {max-width:56ch;font-size:1.12rem}
+  .walk figure {order:initial}
+  .plans {border:0;padding:0}
+  header,footer {gap:.95rem}
+  nav {gap:.95rem;justify-content:flex-start}
+  section+section {padding:2.4rem 0}
+}
+@media(max-width:600px) {
+  body {font-size:1rem}
+  header nav {width:100%;justify-content:space-between;gap:.5rem;font-size:.86rem}
+  header details div {right:0}
+  header {padding:1rem 0}
+  h1 {font-size:clamp(2.3rem,9.8vw,3rem)}
+  .actions {gap:.85rem}
+  .hero {padding-top:2.1rem}
+}
+@media(forced-colors:active){.action{border:1px solid ButtonText}}
+header summary {list-style:none;display:inline-block;padding:.3rem 0}
+header summary::-webkit-details-marker {display:none}
+.hero .requirements,figcaption {text-wrap:balance}
+.hero .requirements {max-width:none}
+@media(max-width:540px) {
+  header nav {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.1rem 1rem}
+  header nav>a,header summary {padding:.5rem 0}
+  header details {justify-self:end}
+  header nav>a:nth-child(2) {justify-self:end}
+}
+@media(min-width:390px) and (max-width:540px) {
+  :lang(zh) header nav,:lang(en) header nav,:lang(ja) header nav {display:flex;gap:.55rem}
+}
+header details {margin-left:auto}
+header details div {top:100%;max-height:65vh;overflow:auto}
