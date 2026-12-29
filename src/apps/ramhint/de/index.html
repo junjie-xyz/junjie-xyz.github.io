@@ -76,7 +76,9 @@
             const cues = item.track.cues
             if (!cues) return
             for (let i = 0; i < cues.length; i++) {
-              cues[i].line = narrow.matches ? 0 : 'auto'
+              const time = cues[i].startTime
+              const menu = panel.id === 'tutorial' ? time >= 13 && time < 19 : time >= 32 && time < 36.5
+              cues[i].line = narrow.matches ? (menu ? 1 : 0) : 'auto'
             }
           }
           item.addEventListener('load', placeText)
