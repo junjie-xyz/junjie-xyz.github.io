@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:04.698
+Der Browser belegt 5,8 GB.
+Müssen Sie ihn gleich beenden?
+
+00:00:06.198 --> 00:00:07.856
+Schauen Sie nach oben.
+
+00:00:07.866 --> 00:00:12.748
+Der Browser belegt am meisten Speicher.
+Trotzdem ist der Speicherdruck normal.
+
+00:00:13.040 --> 00:00:16.690
+Klicken Sie oben in der Menüleiste
+auf das RamHint-Symbol.
+
+00:00:16.700 --> 00:00:18.950
+Kostenlos und ohne Anmeldung.
+
+00:00:19.320 --> 00:00:21.174
+Sortieren Sie nach „Speicher“.
+
+00:00:21.184 --> 00:00:25.288
+Bei großen Projekten ist es normal,
+dass der Editor ganz oben steht.
+
+00:00:26.320 --> 00:00:30.145
+„Anstieg“ zeigt die Veränderung
+in den letzten 5 Minuten.
+
+00:00:30.155 --> 00:00:32.494
+Nur ein Strich? Warten Sie kurz.
+
+00:00:33.320 --> 00:00:37.141
+Ein Klick auf eine App zeigt den Verlauf
+der letzten 10 Minuten.
+
+00:00:37.151 --> 00:00:39.459
+Anfangs fehlen noch Messwerte.
+
+00:00:40.320 --> 00:00:42.958
+Die gestrichelte Linie markiert 4 GB.
+
+00:00:42.968 --> 00:00:46.032
+Der Browser liegt schon
+über 8 Minuten darüber.
+
+00:00:47.050 --> 00:00:50.995
+Speichern, ungenutzte Dokumente
+schließen und später erneut prüfen.
+
+00:00:51.005 --> 00:00:54.950
+Ein einzelner Wert zeigt nicht,
+ob ein Speicherleck vorliegt.
+
+00:00:55.320 --> 00:00:57.203
+Genug vom Nachsehen?
+
+00:00:57.213 --> 00:01:00.996
+Unter „Einstellungen“, „Allgemein“
+schwebende Warnungen aktivieren.
+
+00:01:02.320 --> 00:01:04.779
+Wählen Sie eine passende Warnschwelle.
+
+00:01:04.789 --> 00:01:06.437
+Zum Beispiel 4 GB.
+
+00:01:06.447 --> 00:01:09.214
+Das begrenzt den Verbrauch nicht.
+
+00:01:10.047 --> 00:01:13.240
+Setzen Sie „Dauer über der Schwelle“
+auf 1 Minute.
+
+00:01:13.250 --> 00:01:17.950
+Fällt der Wert rasch unter die Schwelle,
+bleibt die Warnung aus.
+
+00:01:18.208 --> 00:01:20.609
+RamHint prüft alle 15 Sekunden.
+
+00:01:20.619 --> 00:01:24.732
+Pro App erscheint höchstens
+eine Warnung alle 30 Minuten.
+
+00:01:25.053 --> 00:01:28.497
+„Warnung als Vorschau anzeigen“
+öffnet ein Beispielfenster.
+
+00:01:28.507 --> 00:01:31.950
+Sie müssen dazu nicht extra
+den Arbeitsspeicher füllen.
+
+00:01:32.320 --> 00:01:35.673
+Im Diagramm „App anzeigen“ wählen
+und zuerst speichern.
+
+00:01:35.683 --> 00:01:38.027
+Oder schalten Sie die App 1 Std. stumm.
+
+00:01:38.037 --> 00:01:40.380
+RamHint beendet Apps nie automatisch.
+
+00:01:41.145 --> 00:01:44.974
+Im „Warnverlauf“ sehen Sie
+die letzten 50 Warnungen.
+
+00:01:44.984 --> 00:01:47.839
+Der Verlauf ist lokal.
+Sie können ihn abschalten.
+
+00:01:48.282 --> 00:01:51.083
+Sie möchten für jede App
+eine eigene Schwelle?
+
+00:01:51.093 --> 00:01:55.605
+Mit Pro geht das. Bei raschem Anstieg
+erhalten Sie außerdem eine Warnung.
+
+00:01:56.248 --> 00:01:59.664
+Probieren Sie mit der Gratisversion
+Ihre erste Warnung aus.

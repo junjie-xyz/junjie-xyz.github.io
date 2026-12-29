@@ -7,8 +7,13 @@
 <link rel="icon" href="../../../assets/ramhint/icon.png"><link rel="stylesheet" href="../../../assets/ramhint/style.css">
 <meta property="og:type" content="website"><meta property="og:title" content="RamHint for Mac – アプリ別のメモリ使用量を監視・通知">
 <meta property="og:description" content="RamHint は macOS ネイティブアプリです。メニューバーからアプリごとのメモリ使用量を過去 10 分間のグラフで確認できます。設定した上限を超えた状態が続くと、音を鳴らさずにお知らせします。"><meta property="og:url" content="https://junjie.xyz/apps/ramhint/ja/">
-<meta property="og:image" content="https://junjie.xyz/assets/ramhint/ja-list.webp">
-<meta property="og:image:alt" content="RamHint の一覧で Safari のメモリ使用量が 5.8 GB で最も多く、その下に過去 10 分間のグラフが表示されています。"><script type="application/ld+json">{"name": "RamHint", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "url": "https://junjie.xyz/apps/ramhint/ja/", "description": "RamHint は macOS ネイティブアプリです。メニューバーからアプリごとのメモリ使用量を過去 10 分間のグラフで確認できます。設定した上限を超えた状態が続くと、音を鳴らさずにお知らせします。", "inLanguage": "ja", "screenshot": "https://junjie.xyz/assets/ramhint/ja-list.webp", "@context": "https://schema.org", "@type": "SoftwareApplication", "downloadUrl": "https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg", "softwareVersion": "1.0.2", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head>
+<meta property="og:site_name" content="RamHint · Junjie Apps">
+<meta property="og:image" content="https://junjie.xyz/assets/ramhint/ja-share.png"><meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="RamHint の表示例。Safari のメモリ使用量は 5.8 GB で、通知の基準に設定した 4 GB を超えています。">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="RamHint for Mac – アプリ別のメモリ使用量を監視・通知">
+<meta name="twitter:description" content="RamHint は macOS ネイティブアプリです。メニューバーからアプリごとのメモリ使用量を過去 10 分間のグラフで確認できます。設定した上限を超えた状態が続くと、音を鳴らさずにお知らせします。"><meta name="twitter:image" content="https://junjie.xyz/assets/ramhint/ja-share.png">
+<meta name="twitter:image:alt" content="RamHint の表示例。Safari のメモリ使用量は 5.8 GB で、通知の基準に設定した 4 GB を超えています。"><script type="application/ld+json">{"name": "RamHint", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "url": "https://junjie.xyz/apps/ramhint/ja/", "description": "RamHint は macOS ネイティブアプリです。メニューバーからアプリごとのメモリ使用量を過去 10 分間のグラフで確認できます。設定した上限を超えた状態が続くと、音を鳴らさずにお知らせします。", "inLanguage": "ja", "screenshot": "https://junjie.xyz/assets/ramhint/ja-list.webp", "@context": "https://schema.org", "@type": "SoftwareApplication", "downloadUrl": "https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg", "softwareVersion": "1.0.2", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head>
 <body><header>
 <a class="brand" href="index.html"><img src="../../../assets/ramhint/icon.webp" width="48" height="48" alt=""><span>RamHint<small>Junjie Apps</small></span></a>
 <nav><a href="#guide">使い方</a><a href="#download">ダウンロード</a>
@@ -19,12 +24,72 @@
       <div><strong>RamHint · アプリごとのメモリ使用量を通知</strong>
       <h1>メモリを一番使っているアプリは？</h1><p>Mac のメニューバーで、アプリごとのメモリ使用量を確認できます。設定した上限を超えた状態が続くと、RamHint が音を鳴らさずに小さなウインドウでお知らせします。使用量が多くても、アプリの不具合とは限りません。</p>
       <div class="actions"><a class="action" href="https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg">無料版をダウンロード</a><a href="#pricing">無料版と Pro</a></div>
-      <p class="requirements">macOS ネイティブアプリ · macOS 14 以降 · Apple シリコンと Intel プロセッサに対応</p></div>
+      <p class="requirements">macOS ネイティブアプリ · macOS 14 以降 · Apple シリコンと Intel プロセッサに対応</p><a class="watch-link" href="#watch">メモリ使用量の通知を動画で見る（45 秒）</a></div>
       <figure><img fetchpriority="high" width="848" height="1122" src="../../../assets/ramhint/ja-list.webp" alt="RamHint の一覧で Safari のメモリ使用量が 5.8 GB で最も多く、その下に過去 10 分間のグラフが表示されています。"><figcaption>この例では Safari のメモリ使用量が最も多く、Mac 全体のメモリプレッシャーは正常です。</figcaption></figure>
     </section>
     <section id="guide" class="walk">
       <div><h2>アプリのメモリ使用量を確認するには</h2><ol><li><h3>使用量の多いアプリを探す</h3><p>メニューバーの RamHint をクリックします。現在の使用量順、または過去 5 分間の増加量順に並べ替えられます。</p></li><li><h3>使用量の変化を見る</h3><p>アプリを選ぶと、過去 10 分間のグラフが表示されます。破線は通知の基準値です。一時的な増加か、増え続けているのかを確認できます。</p></li><li><h3>通知からグラフを開く</h3><p>設定で上限と、超過してから通知するまでの時間を選びます。通知からグラフを開いたり、そのアプリの通知を 1 時間停止したりできます。</p></li></ol></div>
       <figure><img loading="lazy" width="848" height="828" src="../../../assets/ramhint/ja-focus.webp" alt="Safari のメモリ使用量は 5.8 GB で、グラフの破線が示す 4 GB の上限を超えています。"><figcaption>この例では、Safari のメモリ使用量が上限の 4 GB を超えてから 8 分 30 秒経っています。</figcaption></figure>
+      <div class="films">
+      <details id="watch" class="demo" name="films">
+      <summary id="watch-title">メモリ使用量の通知を動画で見る（45 秒）</summary>
+      <p id="watch-note">Safari のサンプルデータで通知の仕組みを紹介します。英語音声で、日本語を含む 7 言語の字幕があります。</p>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="../../../assets/ramhint/overview-cover.png"
+             aria-labelledby="watch-title" aria-describedby="watch-note">
+        <source src="../../../assets/ramhint/overview.mp4" type="video/mp4">
+        <track kind="subtitles" src="../../../assets/ramhint/overview-en.vtt" srclang="en" label="English"><track kind="subtitles" src="../../../assets/ramhint/overview-zh.vtt" srclang="zh-Hans" label="简体中文"><track kind="subtitles" src="../../../assets/ramhint/overview-zh-hant.vtt" srclang="zh-Hant" label="繁體中文"><track kind="subtitles" src="../../../assets/ramhint/overview-ja.vtt" srclang="ja" label="日本語" default><track kind="subtitles" src="../../../assets/ramhint/overview-de.vtt" srclang="de" label="Deutsch"><track kind="subtitles" src="../../../assets/ramhint/overview-fr.vtt" srclang="fr" label="Français"><track kind="subtitles" src="../../../assets/ramhint/overview-es.vtt" srclang="es" label="Español">
+        <a href="../../../assets/ramhint/overview.mp4">メモリ使用量の通知を動画で見る（45 秒）</a>
+      </video>
+    </details>
+      <details id="tutorial" class="demo" name="films">
+      <summary id="tutorial-title">初めての通知設定（2 分）</summary>
+      <p id="tutorial-note">上限と待ち時間を設定し、通知をプレビューして、特定のアプリの通知を一時停止します。英語音声・日本語字幕です。</p>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="../../../assets/ramhint/guide-en-cover.png"
+             aria-labelledby="tutorial-title" aria-describedby="tutorial-note">
+        <source src="../../../assets/ramhint/guide-en.mp4" type="video/mp4">
+        <track kind="subtitles" src="../../../assets/ramhint/guide-en-en.vtt" srclang="en" label="English"><track kind="subtitles" src="../../../assets/ramhint/guide-en-zh.vtt" srclang="zh-Hans" label="简体中文"><track kind="subtitles" src="../../../assets/ramhint/guide-en-zh-hant.vtt" srclang="zh-Hant" label="繁體中文"><track kind="subtitles" src="../../../assets/ramhint/guide-en-ja.vtt" srclang="ja" label="日本語" default><track kind="subtitles" src="../../../assets/ramhint/guide-en-de.vtt" srclang="de" label="Deutsch"><track kind="subtitles" src="../../../assets/ramhint/guide-en-fr.vtt" srclang="fr" label="Français"><track kind="subtitles" src="../../../assets/ramhint/guide-en-es.vtt" srclang="es" label="Español">
+        <a href="../../../assets/ramhint/guide-en.mp4">初めての通知設定（2 分）</a>
+      </video>
+    </details>
+    </div>
+    <script>
+      function openDemo() {
+        if (location.hash === '#watch' || location.hash === '#tutorial') {
+          document.getElementById(location.hash.slice(1)).open = true
+        }
+      }
+      const narrow = window.matchMedia('(max-width: 640px)')
+      for (const panel of document.querySelectorAll('.demo')) {
+        const player = panel.querySelector('video')
+        const hash = '#' + panel.id
+        panel.addEventListener('toggle', () => {
+          if (!panel.open) {
+            player.pause()
+            if (location.hash === hash) history.replaceState(null, '', location.pathname + location.search)
+          } else {
+            if (location.hash !== hash) history.replaceState(null, '', hash)
+            if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView()
+          }
+        })
+        for (const item of player.querySelectorAll('track')) {
+          function placeText() {
+            const cues = item.track.cues
+            if (!cues) return
+            for (let i = 0; i < cues.length; i++) {
+              cues[i].line = narrow.matches ? 0 : 'auto'
+            }
+          }
+          item.addEventListener('load', placeText)
+          narrow.addEventListener('change', placeText)
+          placeText()
+        }
+      }
+      openDemo()
+      window.addEventListener('hashchange', openDemo)
+      document.querySelector('.watch-link').addEventListener('click', () => {
+        document.getElementById('watch').open = true
+      })
+    </script>
     </section>
     <section id="download" class="install">
       <div><h2>RamHint のインストールと更新</h2><p>ダウンロードした DMG ファイルを開き、RamHint を「アプリケーション」フォルダにドラッグします。そのフォルダから RamHint を開きます。</p><a class="action" href="https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg">無料版をダウンロード</a>

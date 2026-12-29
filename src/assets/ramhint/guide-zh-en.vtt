@@ -1,0 +1,132 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:04.698
+Safari is using 5.8 GB.
+Do you need to close it?
+
+00:00:06.198 --> 00:00:08.452
+Start with memory pressure.
+
+00:00:08.462 --> 00:00:12.748
+Here it is normal, even with
+Safari at the top of the list.
+
+00:00:13.040 --> 00:00:15.465
+Open RamHint from the menu bar.
+
+00:00:15.475 --> 00:00:18.950
+You can use the free version
+without an account.
+
+00:00:19.320 --> 00:00:22.033
+Click Memory for the current ranking.
+
+00:00:22.043 --> 00:00:25.288
+Large projects can put
+an editor near the top.
+
+00:00:26.320 --> 00:00:27.662
+Switch to Growth.
+
+00:00:27.672 --> 00:00:29.992
+This compares the last 5 minutes.
+
+00:00:30.002 --> 00:00:32.494
+A dash means you need more readings.
+
+00:00:33.320 --> 00:00:36.737
+Select an app to see
+up to 10 minutes of history.
+
+00:00:36.747 --> 00:00:39.459
+Give it time to fill in after launch.
+
+00:00:40.320 --> 00:00:43.119
+In this example,
+the dashed line marks 4 GB.
+
+00:00:43.129 --> 00:00:46.032
+Safari has stayed above it
+for over 8 minutes.
+
+00:00:47.050 --> 00:00:50.326
+Save your work,
+close a document you no longer need,
+
+00:00:50.336 --> 00:00:52.246
+then check the trend again.
+
+00:00:52.256 --> 00:00:54.950
+A high reading alone
+cannot prove a leak.
+
+00:00:55.320 --> 00:00:58.016
+To stop checking by hand,
+open Settings.
+
+00:00:58.026 --> 00:01:00.996
+Under General, turn on
+Show a floating alert.
+
+00:01:02.320 --> 00:01:05.173
+Set an alert limit
+that fits your work.
+
+00:01:05.183 --> 00:01:07.096
+4 GB is just an example.
+
+00:01:07.106 --> 00:01:09.214
+It does not cap memory use.
+
+00:01:10.047 --> 00:01:12.836
+Set Time above limit to one minute.
+
+00:01:12.846 --> 00:01:17.950
+A brief spike that drops back below
+the line will not trigger this alert.
+
+00:01:18.208 --> 00:01:20.728
+RamHint checks every 15 seconds.
+
+00:01:20.738 --> 00:01:24.732
+Each app can trigger at most
+one alert every 30 minutes.
+
+00:01:25.053 --> 00:01:28.003
+Click Preview alert to see the sample.
+
+00:01:28.013 --> 00:01:31.950
+You can try it without making an app
+use extra memory.
+
+00:01:32.320 --> 00:01:35.596
+On the chart, choose Show app
+to return to your work.
+
+00:01:35.606 --> 00:01:37.933
+You can mute that app for one hour.
+
+00:01:37.943 --> 00:01:40.380
+RamHint never quits it automatically.
+
+00:01:41.145 --> 00:01:44.055
+Open Alert history
+to review recent alerts.
+
+00:01:44.065 --> 00:01:47.839
+You can keep the last 50 on your Mac
+or switch history off.
+
+00:01:48.282 --> 00:01:51.277
+If your editor needs more room
+than your chat app,
+
+00:01:51.287 --> 00:01:53.468
+Pro lets you set different limits.
+
+00:01:53.478 --> 00:01:55.605
+It also adds rapid growth alerts.
+
+00:01:56.248 --> 00:01:59.664
+Start with the free version.
+Try one alert today.

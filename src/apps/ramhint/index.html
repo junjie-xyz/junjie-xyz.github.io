@@ -7,8 +7,13 @@
 <link rel="icon" href="../../assets/ramhint/icon.png"><link rel="stylesheet" href="../../assets/ramhint/style.css">
 <meta property="og:type" content="website"><meta property="og:title" content="RamHint for Mac – App memory monitor and alerts">
 <meta property="og:description" content="RamHint is a native macOS app that shows memory use by app in the menu bar. See a 10-minute chart and get a silent alert if an app stays over your limit."><meta property="og:url" content="https://junjie.xyz/apps/ramhint/">
-<meta property="og:image" content="https://junjie.xyz/assets/ramhint/en-list.webp">
-<meta property="og:image:alt" content="RamHint ranks Safari first at 5.8 GB and shows its memory use over the last 10 minutes."><script type="application/ld+json">{"name": "RamHint", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "url": "https://junjie.xyz/apps/ramhint/", "description": "RamHint is a native macOS app that shows memory use by app in the menu bar. See a 10-minute chart and get a silent alert if an app stays over your limit.", "inLanguage": "en", "screenshot": "https://junjie.xyz/assets/ramhint/en-list.webp", "@context": "https://schema.org", "@type": "SoftwareApplication", "downloadUrl": "https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg", "softwareVersion": "1.0.2", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head>
+<meta property="og:site_name" content="RamHint · Junjie Apps">
+<meta property="og:image" content="https://junjie.xyz/assets/ramhint/en-share.png"><meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="A sample chart in RamHint shows Safari using 5.8 GB of memory, above the 4 GB alert limit.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="RamHint for Mac – App memory monitor and alerts">
+<meta name="twitter:description" content="RamHint is a native macOS app that shows memory use by app in the menu bar. See a 10-minute chart and get a silent alert if an app stays over your limit."><meta name="twitter:image" content="https://junjie.xyz/assets/ramhint/en-share.png">
+<meta name="twitter:image:alt" content="A sample chart in RamHint shows Safari using 5.8 GB of memory, above the 4 GB alert limit."><script type="application/ld+json">{"name": "RamHint", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "url": "https://junjie.xyz/apps/ramhint/", "description": "RamHint is a native macOS app that shows memory use by app in the menu bar. See a 10-minute chart and get a silent alert if an app stays over your limit.", "inLanguage": "en", "screenshot": "https://junjie.xyz/assets/ramhint/en-list.webp", "@context": "https://schema.org", "@type": "SoftwareApplication", "downloadUrl": "https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg", "softwareVersion": "1.0.2", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head>
 <body><header>
 <a class="brand" href="index.html"><img src="../../assets/ramhint/icon.webp" width="48" height="48" alt=""><span>RamHint<small>Junjie Apps</small></span></a>
 <nav><a href="#guide">How it works</a><a href="#download">Download</a>
@@ -19,12 +24,72 @@
       <div><strong>RamHint · Memory alerts for Mac apps</strong>
       <h1>Which app is using the most memory?</h1><p>Check memory use by app in your Mac’s menu bar. When an app stays over the limit you set, RamHint shows a silent pop-up. High memory use alone doesn’t mean something is wrong.</p>
       <div class="actions"><a class="action" href="https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg">Download the free version</a><a href="#pricing">Free and Pro</a></div>
-      <p class="requirements">Native macOS app · macOS 14 or later · Apple silicon and Intel</p></div>
+      <p class="requirements">Native macOS app · macOS 14 or later · Apple silicon and Intel</p><a class="watch-link" href="#watch">Watch a memory alert in action (45 seconds)</a></div>
       <figure><img fetchpriority="high" width="848" height="1122" src="../../assets/ramhint/en-list.webp" alt="RamHint ranks Safari first at 5.8 GB and shows its memory use over the last 10 minutes."><figcaption>In this example, Safari uses the most memory, but memory pressure on the Mac is still normal.</figcaption></figure>
     </section>
     <section id="guide" class="walk">
       <div><h2>How to check an app’s memory use</h2><ol><li><h3>Find the app</h3><p>Click RamHint in the menu bar. Sort by current memory use or by the increase over the last 5 minutes.</p></li><li><h3>Check the trend</h3><p>Select an app to see the last 10 minutes. The dashed line marks your alert limit. Look for a brief spike or a steady rise.</p></li><li><h3>Review an alert</h3><p>In Settings, choose a memory limit and how long an app must stay at or above it. From an alert, open the chart or mute alerts for that app for an hour.</p></li></ol></div>
       <figure><img loading="lazy" width="848" height="828" src="../../assets/ramhint/en-focus.webp" alt="Safari’s chart shows 5.8 GB of memory in use, above the dashed line at 4 GB."><figcaption>In this example, Safari has been above the 4 GB limit for 8 minutes and 30 seconds.</figcaption></figure>
+      <div class="films">
+      <details id="watch" class="demo" name="films">
+      <summary id="watch-title">Watch a memory alert in action (45 seconds)</summary>
+      <p id="watch-note">Follow Safari’s memory use with sample readings. Subtitles are available in seven languages.</p>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="../../assets/ramhint/overview-cover.png"
+             aria-labelledby="watch-title" aria-describedby="watch-note">
+        <source src="../../assets/ramhint/overview.mp4" type="video/mp4">
+        <track kind="subtitles" src="../../assets/ramhint/overview-en.vtt" srclang="en" label="English" default><track kind="subtitles" src="../../assets/ramhint/overview-zh.vtt" srclang="zh-Hans" label="简体中文"><track kind="subtitles" src="../../assets/ramhint/overview-zh-hant.vtt" srclang="zh-Hant" label="繁體中文"><track kind="subtitles" src="../../assets/ramhint/overview-ja.vtt" srclang="ja" label="日本語"><track kind="subtitles" src="../../assets/ramhint/overview-de.vtt" srclang="de" label="Deutsch"><track kind="subtitles" src="../../assets/ramhint/overview-fr.vtt" srclang="fr" label="Français"><track kind="subtitles" src="../../assets/ramhint/overview-es.vtt" srclang="es" label="Español">
+        <a href="../../assets/ramhint/overview.mp4">Watch a memory alert in action (45 seconds)</a>
+      </video>
+    </details>
+      <details id="tutorial" class="demo" name="films">
+      <summary id="tutorial-title">Set up your first alert (2 minutes)</summary>
+      <p id="tutorial-note">Choose a limit and a delay, preview the alert and see how to mute one app.</p>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="../../assets/ramhint/guide-en-cover.png"
+             aria-labelledby="tutorial-title" aria-describedby="tutorial-note">
+        <source src="../../assets/ramhint/guide-en.mp4" type="video/mp4">
+        <track kind="subtitles" src="../../assets/ramhint/guide-en-en.vtt" srclang="en" label="English" default><track kind="subtitles" src="../../assets/ramhint/guide-en-zh.vtt" srclang="zh-Hans" label="简体中文"><track kind="subtitles" src="../../assets/ramhint/guide-en-zh-hant.vtt" srclang="zh-Hant" label="繁體中文"><track kind="subtitles" src="../../assets/ramhint/guide-en-ja.vtt" srclang="ja" label="日本語"><track kind="subtitles" src="../../assets/ramhint/guide-en-de.vtt" srclang="de" label="Deutsch"><track kind="subtitles" src="../../assets/ramhint/guide-en-fr.vtt" srclang="fr" label="Français"><track kind="subtitles" src="../../assets/ramhint/guide-en-es.vtt" srclang="es" label="Español">
+        <a href="../../assets/ramhint/guide-en.mp4">Set up your first alert (2 minutes)</a>
+      </video>
+    </details>
+    </div>
+    <script>
+      function openDemo() {
+        if (location.hash === '#watch' || location.hash === '#tutorial') {
+          document.getElementById(location.hash.slice(1)).open = true
+        }
+      }
+      const narrow = window.matchMedia('(max-width: 640px)')
+      for (const panel of document.querySelectorAll('.demo')) {
+        const player = panel.querySelector('video')
+        const hash = '#' + panel.id
+        panel.addEventListener('toggle', () => {
+          if (!panel.open) {
+            player.pause()
+            if (location.hash === hash) history.replaceState(null, '', location.pathname + location.search)
+          } else {
+            if (location.hash !== hash) history.replaceState(null, '', hash)
+            if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView()
+          }
+        })
+        for (const item of player.querySelectorAll('track')) {
+          function placeText() {
+            const cues = item.track.cues
+            if (!cues) return
+            for (let i = 0; i < cues.length; i++) {
+              cues[i].line = narrow.matches ? 0 : 'auto'
+            }
+          }
+          item.addEventListener('load', placeText)
+          narrow.addEventListener('change', placeText)
+          placeText()
+        }
+      }
+      openDemo()
+      window.addEventListener('hashchange', openDemo)
+      document.querySelector('.watch-link').addEventListener('click', () => {
+        document.getElementById('watch').open = true
+      })
+    </script>
     </section>
     <section id="download" class="install">
       <div><h2>Install and update RamHint</h2><p>Open the downloaded DMG file. Drag RamHint to Applications, then open it from there.</p><a class="action" href="https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg">Download the free version</a>

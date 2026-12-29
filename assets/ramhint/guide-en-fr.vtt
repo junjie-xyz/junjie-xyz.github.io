@@ -1,0 +1,134 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:04.841
+Safari utilise 5,8 Go.
+Faut-il quitter l’app ?
+
+00:00:06.320 --> 00:00:08.320
+Vérifiez la pression mémoire.
+
+00:00:08.330 --> 00:00:12.136
+Elle est normale, même si Safari
+arrive en tête de liste.
+
+00:00:13.275 --> 00:00:15.467
+Ouvrez RamHint dans la barre des menus.
+
+00:00:15.477 --> 00:00:18.618
+La version gratuite
+ne nécessite aucun compte.
+
+00:00:19.320 --> 00:00:21.845
+« Mémoire » classe les apps
+par consommation.
+
+00:00:21.855 --> 00:00:24.876
+Un gros projet peut faire passer
+l’éditeur en tête.
+
+00:00:26.320 --> 00:00:29.816
+« Hausse » compare les variations
+sur les 5 dernières minutes.
+
+00:00:29.826 --> 00:00:32.199
+Un tiret ? Il manque encore des mesures.
+
+00:00:33.320 --> 00:00:36.574
+Un clic sur une app affiche
+jusqu’à 10 min de données.
+
+00:00:36.584 --> 00:00:39.167
+Au démarrage, la courbe se trace
+peu à peu.
+
+00:00:40.121 --> 00:00:43.434
+Ici, les pointillés marquent
+le seuil de 4 Go.
+
+00:00:43.444 --> 00:00:46.880
+Safari le dépasse depuis
+plus de 8 minutes.
+
+00:00:47.040 --> 00:00:50.320
+Enregistrez puis fermez
+un document devenu inutile.
+
+00:00:50.330 --> 00:00:52.243
+Observez à nouveau la courbe.
+
+00:00:52.253 --> 00:00:54.950
+Un chiffre ne prouve pas
+une fuite de mémoire.
+
+00:00:55.320 --> 00:00:58.061
+Pour recevoir des alertes,
+ouvrez Réglages.
+
+00:00:58.071 --> 00:01:01.091
+Dans Général, activez
+les alertes flottantes.
+
+00:01:02.320 --> 00:01:05.242
+Adaptez le seuil d’alerte à vos besoins.
+
+00:01:05.252 --> 00:01:07.211
+4 Go, c’est un exemple.
+
+00:01:07.221 --> 00:01:09.379
+Ce seuil ne limite pas la mémoire.
+
+00:01:10.320 --> 00:01:12.836
+Fixez la durée au-dessus du seuil
+à 1 min.
+
+00:01:12.846 --> 00:01:17.453
+Aucune alerte si la courbe redescend
+vite sous le seuil après un pic.
+
+00:01:18.174 --> 00:01:20.730
+RamHint vérifie toutes les 15 secondes.
+
+00:01:20.740 --> 00:01:24.789
+Chaque app déclenche au plus
+une alerte toutes les 30 minutes.
+
+00:01:25.320 --> 00:01:27.946
+Choisissez
+« Afficher un aperçu de l’alerte ».
+
+00:01:27.956 --> 00:01:31.462
+Inutile d’augmenter la mémoire
+utilisée par une app.
+
+00:01:32.298 --> 00:01:35.663
+« Afficher l’app » permet
+de reprendre votre travail.
+
+00:01:35.673 --> 00:01:38.065
+Suspendez ses alertes pendant une heure.
+
+00:01:38.075 --> 00:01:40.579
+RamHint ne ferme jamais l’app
+à votre place.
+
+00:01:41.040 --> 00:01:44.044
+Ouvrez « Historique des alertes »
+pour les revoir.
+
+00:01:44.054 --> 00:01:47.950
+Gardez les 50 dernières sur votre Mac
+ou désactivez l’historique.
+
+00:01:48.102 --> 00:01:51.297
+Votre éditeur consomme plus
+que votre messagerie ?
+
+00:01:51.307 --> 00:01:53.633
+Pro permet un seuil par app.
+
+00:01:53.643 --> 00:01:55.913
+Pro signale aussi les hausses rapides.
+
+00:01:56.217 --> 00:01:59.716
+Testez votre première alerte
+avec la version gratuite.

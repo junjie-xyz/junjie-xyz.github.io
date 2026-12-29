@@ -7,8 +7,13 @@
 <link rel="icon" href="../../../assets/ramhint/icon.png"><link rel="stylesheet" href="../../../assets/ramhint/style.css">
 <meta property="og:type" content="website"><meta property="og:title" content="RamHint · App 記憶體用量提醒｜Mac 選單列工具">
 <meta property="og:description" content="RamHint 是一款原生 macOS 應用程式。從選單列查看各個 App 最近 10 分鐘的記憶體用量，當用量持續超過你設定的上限時，便會收到無聲提醒。"><meta property="og:url" content="https://junjie.xyz/apps/ramhint/zh-hant/">
-<meta property="og:image" content="https://junjie.xyz/assets/ramhint/zh-hant-list.webp">
-<meta property="og:image:alt" content="RamHint 清單中，Safari 以 5.8 GB 排在第一，下方顯示最近 10 分鐘的記憶體用量。"><script type="application/ld+json">{"name": "RamHint", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "url": "https://junjie.xyz/apps/ramhint/zh-hant/", "description": "RamHint 是一款原生 macOS 應用程式。從選單列查看各個 App 最近 10 分鐘的記憶體用量，當用量持續超過你設定的上限時，便會收到無聲提醒。", "inLanguage": "zh-Hant", "screenshot": "https://junjie.xyz/assets/ramhint/zh-hant-list.webp", "@context": "https://schema.org", "@type": "SoftwareApplication", "downloadUrl": "https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg", "softwareVersion": "1.0.2", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head>
+<meta property="og:site_name" content="RamHint · Junjie Apps">
+<meta property="og:image" content="https://junjie.xyz/assets/ramhint/zh-hant-share.png"><meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="RamHint 的範例圖表顯示，Safari 使用了 5.8 GB 記憶體，超過 4 GB 的提醒上限。">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="RamHint · App 記憶體用量提醒｜Mac 選單列工具">
+<meta name="twitter:description" content="RamHint 是一款原生 macOS 應用程式。從選單列查看各個 App 最近 10 分鐘的記憶體用量，當用量持續超過你設定的上限時，便會收到無聲提醒。"><meta name="twitter:image" content="https://junjie.xyz/assets/ramhint/zh-hant-share.png">
+<meta name="twitter:image:alt" content="RamHint 的範例圖表顯示，Safari 使用了 5.8 GB 記憶體，超過 4 GB 的提醒上限。"><script type="application/ld+json">{"name": "RamHint", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "url": "https://junjie.xyz/apps/ramhint/zh-hant/", "description": "RamHint 是一款原生 macOS 應用程式。從選單列查看各個 App 最近 10 分鐘的記憶體用量，當用量持續超過你設定的上限時，便會收到無聲提醒。", "inLanguage": "zh-Hant", "screenshot": "https://junjie.xyz/assets/ramhint/zh-hant-list.webp", "@context": "https://schema.org", "@type": "SoftwareApplication", "downloadUrl": "https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg", "softwareVersion": "1.0.2", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head>
 <body><header>
 <a class="brand" href="index.html"><img src="../../../assets/ramhint/icon.webp" width="48" height="48" alt=""><span>RamHint<small>Junjie Apps</small></span></a>
 <nav><a href="#guide">使用指南</a><a href="#download">下載</a>
@@ -19,12 +24,72 @@
       <div><strong>RamHint · App 記憶體用量提醒</strong>
       <h1>哪個 App 最佔記憶體？</h1><p>從 Mac 選單列查看每個 App 的記憶體用量。當某個 App 的用量持續超過你設定的上限，RamHint 會以無聲的浮動視窗提醒你。用量高不一定代表 App 出了問題。</p>
       <div class="actions"><a class="action" href="https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg">下載免費版</a><a href="#pricing">免費版與 Pro</a></div>
-      <p class="requirements">原生 macOS 應用程式 · macOS 14 或以上版本 · 支援 Apple 晶片和 Intel 處理器</p></div>
+      <p class="requirements">原生 macOS 應用程式 · macOS 14 或以上版本 · 支援 Apple 晶片和 Intel 處理器</p><a class="watch-link" href="#watch">觀看記憶體用量提醒示範（45 秒）</a></div>
       <figure><img fetchpriority="high" width="848" height="1122" src="../../../assets/ramhint/zh-hant-list.webp" alt="RamHint 清單中，Safari 以 5.8 GB 排在第一，下方顯示最近 10 分鐘的記憶體用量。"><figcaption>在這個範例中，Safari 的記憶體用量最高，整台 Mac 的記憶體壓力仍然正常。</figcaption></figure>
     </section>
     <section id="guide" class="walk">
       <div><h2>如何查看 App 的記憶體用量</h2><ol><li><h3>找出用量最高的 App</h3><p>按一下選單列中的 RamHint。你可以依目前的記憶體用量排序，也可以依最近 5 分鐘的增加量排序。</p></li><li><h3>查看用量是否回落</h3><p>選取 App，查看最近 10 分鐘的走勢。虛線標示提醒上限，方便判斷用量是短暫升高，還是持續上升。</p></li><li><h3>設定與處理提醒</h3><p>在「設定」中選擇記憶體用量上限，並指定超過上限多久後才提醒。收到提醒時，你可以打開圖表，或暫停這個 App 的提醒 1 小時。</p></li></ol></div>
       <figure><img loading="lazy" width="848" height="828" src="../../../assets/ramhint/zh-hant-focus.webp" alt="Safari 的記憶體用量達到 5.8 GB，超過圖中虛線標示的 4 GB 提醒上限。"><figcaption>在這個範例中，Safari 的記憶體用量已連續 8 分 30 秒超過 4 GB。</figcaption></figure>
+      <div class="films">
+      <details id="watch" class="demo" name="films">
+      <summary id="watch-title">觀看記憶體用量提醒示範（45 秒）</summary>
+      <p id="watch-note">以 Safari 的範例資料說明提醒方式。英文旁白，提供七種語言的字幕。</p>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="../../../assets/ramhint/overview-cover.png"
+             aria-labelledby="watch-title" aria-describedby="watch-note">
+        <source src="../../../assets/ramhint/overview.mp4" type="video/mp4">
+        <track kind="subtitles" src="../../../assets/ramhint/overview-en.vtt" srclang="en" label="English"><track kind="subtitles" src="../../../assets/ramhint/overview-zh.vtt" srclang="zh-Hans" label="简体中文"><track kind="subtitles" src="../../../assets/ramhint/overview-zh-hant.vtt" srclang="zh-Hant" label="繁體中文" default><track kind="subtitles" src="../../../assets/ramhint/overview-ja.vtt" srclang="ja" label="日本語"><track kind="subtitles" src="../../../assets/ramhint/overview-de.vtt" srclang="de" label="Deutsch"><track kind="subtitles" src="../../../assets/ramhint/overview-fr.vtt" srclang="fr" label="Français"><track kind="subtitles" src="../../../assets/ramhint/overview-es.vtt" srclang="es" label="Español">
+        <a href="../../../assets/ramhint/overview.mp4">觀看記憶體用量提醒示範（45 秒）</a>
+      </video>
+    </details>
+      <details id="tutorial" class="demo" name="films">
+      <summary id="tutorial-title">設定第一次提醒（2 分鐘）</summary>
+      <p id="tutorial-note">中文旁白搭配簡體中文介面與繁體中文字幕。設定上限和持續時間，預覽提醒，再暫停個別 App 的提醒。</p>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="../../../assets/ramhint/guide-zh-cover.png"
+             aria-labelledby="tutorial-title" aria-describedby="tutorial-note">
+        <source src="../../../assets/ramhint/guide-zh.mp4" type="video/mp4">
+        <track kind="subtitles" src="../../../assets/ramhint/guide-zh-en.vtt" srclang="en" label="English"><track kind="subtitles" src="../../../assets/ramhint/guide-zh-zh.vtt" srclang="zh-Hans" label="简体中文"><track kind="subtitles" src="../../../assets/ramhint/guide-zh-zh-hant.vtt" srclang="zh-Hant" label="繁體中文" default><track kind="subtitles" src="../../../assets/ramhint/guide-zh-ja.vtt" srclang="ja" label="日本語"><track kind="subtitles" src="../../../assets/ramhint/guide-zh-de.vtt" srclang="de" label="Deutsch"><track kind="subtitles" src="../../../assets/ramhint/guide-zh-fr.vtt" srclang="fr" label="Français"><track kind="subtitles" src="../../../assets/ramhint/guide-zh-es.vtt" srclang="es" label="Español">
+        <a href="../../../assets/ramhint/guide-zh.mp4">設定第一次提醒（2 分鐘）</a>
+      </video>
+    </details>
+    </div>
+    <script>
+      function openDemo() {
+        if (location.hash === '#watch' || location.hash === '#tutorial') {
+          document.getElementById(location.hash.slice(1)).open = true
+        }
+      }
+      const narrow = window.matchMedia('(max-width: 640px)')
+      for (const panel of document.querySelectorAll('.demo')) {
+        const player = panel.querySelector('video')
+        const hash = '#' + panel.id
+        panel.addEventListener('toggle', () => {
+          if (!panel.open) {
+            player.pause()
+            if (location.hash === hash) history.replaceState(null, '', location.pathname + location.search)
+          } else {
+            if (location.hash !== hash) history.replaceState(null, '', hash)
+            if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView()
+          }
+        })
+        for (const item of player.querySelectorAll('track')) {
+          function placeText() {
+            const cues = item.track.cues
+            if (!cues) return
+            for (let i = 0; i < cues.length; i++) {
+              cues[i].line = narrow.matches ? 0 : 'auto'
+            }
+          }
+          item.addEventListener('load', placeText)
+          narrow.addEventListener('change', placeText)
+          placeText()
+        }
+      }
+      openDemo()
+      window.addEventListener('hashchange', openDemo)
+      document.querySelector('.watch-link').addEventListener('click', () => {
+        document.getElementById('watch').open = true
+      })
+    </script>
     </section>
     <section id="download" class="install">
       <div><h2>安裝和更新 RamHint</h2><p>打開下載的 DMG 檔案，將 RamHint 拖到「應用程式」檔案夾，再從該處打開。</p><a class="action" href="https://github.com/junjie-xyz/ramhint/releases/download/v1.0.2/ramhint-1.0.2-universal.dmg">下載免費版</a>

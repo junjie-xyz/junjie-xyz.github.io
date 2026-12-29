@@ -1,0 +1,126 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:04.698
+Le navigateur utilise 5,8 Go.
+Faut-il le quitter tout de suite ?
+
+00:00:06.198 --> 00:00:07.856
+Regardez en haut de la liste.
+
+00:00:07.866 --> 00:00:12.748
+Le navigateur consomme le plus,
+mais la pression mémoire reste normale.
+
+00:00:13.040 --> 00:00:16.690
+Cliquez sur l’icône de RamHint
+dans la barre des menus, en haut.
+
+00:00:16.700 --> 00:00:18.950
+C’est gratuit, sans inscription.
+
+00:00:19.320 --> 00:00:21.174
+Triez par « Mémoire ».
+
+00:00:21.184 --> 00:00:25.288
+Avec un gros projet, il est normal
+que l’éditeur arrive en tête.
+
+00:00:26.320 --> 00:00:30.145
+« Hausse » montre l’évolution
+sur les 5 dernières minutes.
+
+00:00:30.155 --> 00:00:32.494
+Un tiret ? Patientez un instant.
+
+00:00:33.320 --> 00:00:37.141
+Cliquez sur une app pour voir la courbe
+des 10 dernières minutes.
+
+00:00:37.151 --> 00:00:39.459
+Au départ, il faut patienter un peu.
+
+00:00:40.320 --> 00:00:42.958
+Les pointillés marquent
+le seuil de 4 Go.
+
+00:00:42.968 --> 00:00:46.032
+Le navigateur le dépasse
+depuis plus de 8 minutes.
+
+00:00:47.050 --> 00:00:50.995
+Enregistrez et fermez les documents
+inutiles, puis vérifiez à nouveau.
+
+00:00:51.005 --> 00:00:54.950
+Une seule mesure ne suffit pas
+à confirmer une fuite de mémoire.
+
+00:00:55.320 --> 00:00:57.203
+Vous préférez être averti ?
+
+00:00:57.213 --> 00:01:00.996
+Dans Réglages, puis Général, activez
+les alertes flottantes.
+
+00:01:02.320 --> 00:01:04.779
+Adaptez le seuil à votre usage habituel.
+
+00:01:04.789 --> 00:01:06.437
+Par exemple, 4 Go.
+
+00:01:06.447 --> 00:01:09.214
+Cela ne limite pas la mémoire
+utilisée par l’app.
+
+00:01:10.047 --> 00:01:13.240
+Réglez « Durée au-dessus du seuil »
+sur 1 minute.
+
+00:01:13.250 --> 00:01:17.950
+Aucune alerte si la courbe redescend
+vite sous le seuil après un pic.
+
+00:01:18.208 --> 00:01:20.609
+RamHint vérifie toutes les 15 secondes.
+
+00:01:20.619 --> 00:01:24.732
+Chaque app déclenche au plus
+une alerte toutes les 30 minutes.
+
+00:01:25.053 --> 00:01:28.497
+« Afficher un aperçu de l’alerte »
+montre un exemple.
+
+00:01:28.507 --> 00:01:31.950
+Inutile de saturer la mémoire
+en ouvrant plusieurs apps.
+
+00:01:32.320 --> 00:01:35.673
+Choisissez « Afficher l’app »
+et enregistrez votre travail.
+
+00:01:35.683 --> 00:01:38.027
+Ou suspendez les alertes une heure.
+
+00:01:38.037 --> 00:01:40.380
+RamHint ne ferme pas l’app
+à votre place.
+
+00:01:41.145 --> 00:01:44.974
+« Historique des alertes » affiche
+les 50 dernières alertes.
+
+00:01:44.984 --> 00:01:47.839
+L’historique reste local.
+Désactivez-le au besoin.
+
+00:01:48.282 --> 00:01:51.083
+Un seuil différent pour chaque app ?
+
+00:01:51.093 --> 00:01:55.605
+Pro permet de le régler pour chaque app
+et signale les hausses rapides.
+
+00:01:56.248 --> 00:01:59.664
+Testez votre première alerte
+avec la version gratuite.
